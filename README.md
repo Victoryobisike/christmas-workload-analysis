@@ -2,7 +2,7 @@
 
 *A little Christmas, a little family drama, and a lot of data analytics.*
 
-> "I'm never spending Christmas with my family again." 😂
+> "I'm never spending Christmas with my family again." 
 
 That was the thought that inspired this project.
 
@@ -103,6 +103,12 @@ The dashboard includes two slicers:
 
 These allow users to explore the activities and workload distribution from different perspectives.
 
+## Dashboard Preview
+
+Here's a look at the Power BI dashboard built for this project:
+
+![Christmas Workload Analysis Dashboard](<christmas-dashboard.png.png>)
+
 ## 🔍 Key Findings
 
 So, what did the data reveal?
@@ -156,7 +162,7 @@ Counting completed activities tells us one thing. Measuring time spent working t
 
 Together, these perspectives provide a more complete picture of how responsibilities were distributed.
 
-## 🧮 DAX measures
+## DAX measures
 
 Some of the measures created for this project include:
 
